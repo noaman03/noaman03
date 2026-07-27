@@ -15,34 +15,14 @@ I work primarily with Flutter, Dart, Firebase, C#, SQL Server, Unity, Python, an
 
 ## Featured Projects
 
-### [NAO VR](https://github.com/noaman03/nao_vr)
-
-A Unity VR prototype combining ESP32 motion controllers, UDP tracking, Python computer-vision utilities, and a separate Flutter companion prototype.
-
-### [Instagram Clone](https://github.com/noaman03/instagram-clone)
-
-A Flutter and Firebase social application with authentication, posts, reels, stories, comments, search, profiles, direct messaging, and an offline demonstration mode.
-
-### [Padel Management System](https://github.com/noaman03/padel-management-system)
-
-A Flutter portfolio prototype for padel-court discovery, reservations, tournaments, owner dashboards, and player communication.
-
-### [PSA Fitness Academy](https://github.com/noaman03/fitness-academy-website)
-
-A Flutter Web and Firebase platform for academy roles, attendance, training plans, payments, QR workflows, and reporting.
-
-### [Pharmacy Management System](https://github.com/noaman03/pharmacy-system-management-desktop)
-
-A C# Windows Forms and SQL Server desktop application for pharmacy users, medicine inventory, sales, and stock management.
-
-### [Food Delivery App](https://github.com/noaman03/food_delivery)
-
-A Flutter food-delivery interface using feature-based clean architecture, GetX, cart and checkout workflows, maps, and distance-based delivery-fee calculations.
-
-## More Projects
-
-- [Khayyer Food Donation](https://github.com/noaman03/food_donation_app): a bilingual Flutter and Firebase food-donation platform for individual donors and organizations.
-- [Todo List and Weather](https://github.com/noaman03/todo-list-weather-api): an offline SQLite task manager with reminders and OpenWeatherMap integration.
+1. **[NAO VR](https://github.com/noaman03/nao-vr)** - Unity, ESP32, UDP tracking, Python vision tools, and a Flutter companion prototype.
+2. **[Instagram Clone](https://github.com/noaman03/instagram-clone)** - Flutter and Firebase social app with posts, stories, reels, profiles, search, and chat.
+3. **[PSA Fitness Academy](https://github.com/noaman03/psa-fitness-academy)** - Flutter Web and Firebase platform for academy roles, attendance, training, payments, QR workflows, and reports.
+4. **[Khayyer Food Donation](https://github.com/noaman03/khayyer-food-donation)** - Bilingual Flutter and Firebase platform connecting individual donors and organizations.
+5. **[Food Delivery App](https://github.com/noaman03/food-delivery-app)** - Flutter app with clean architecture, GetX, cart, checkout, maps, and distance-based delivery fees.
+6. **[Pharmacy Management System](https://github.com/noaman03/pharmacy-management-system)** - C# Windows Forms and SQL Server application for users, inventory, sales, and stock.
+7. **[Padel Management System](https://github.com/noaman03/padel-management-system)** - Flutter prototype for court discovery, reservations, tournaments, owner dashboards, and player communication.
+8. **[Todo List and Weather](https://github.com/noaman03/todo-list-and-weather)** - Offline Flutter task manager with SQLite, reminders, calendar views, and OpenWeatherMap integration.
 
 ## Selected Technologies
 
