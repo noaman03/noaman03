@@ -17,12 +17,15 @@ I work primarily with Flutter, Dart, Firebase, C#, SQL Server, Unity, Python, an
 
 1. **[NAO VR](https://github.com/noaman03/nao-vr)** - Unity, ESP32, UDP tracking, Python vision tools, and a Flutter companion prototype.
 2. **[Instagram Clone](https://github.com/noaman03/instagram-clone)** - Flutter and Firebase social app with posts, stories, reels, profiles, search, and chat.
-3. **[PSA Fitness Academy](https://github.com/noaman03/psa-fitness-academy)** - Flutter Web and Firebase platform for academy roles, attendance, training, payments, QR workflows, and reports.
-4. **[Khayyer Food Donation](https://github.com/noaman03/khayyer-food-donation)** - Bilingual Flutter and Firebase platform connecting individual donors and organizations.
-5. **[Food Delivery App](https://github.com/noaman03/food-delivery-app)** - Flutter app with clean architecture, GetX, cart, checkout, maps, and distance-based delivery fees.
-6. **[Pharmacy Management System](https://github.com/noaman03/pharmacy-management-system)** - C# Windows Forms and SQL Server application for users, inventory, sales, and stock.
-7. **[Padel Management System](https://github.com/noaman03/padel-management-system)** - Flutter prototype for court discovery, reservations, tournaments, owner dashboards, and player communication.
-8. **[Todo List and Weather](https://github.com/noaman03/todo-list-and-weather)** - Offline Flutter task manager with SQLite, reminders, calendar views, and OpenWeatherMap integration.
+3. **[A-store E-commerce](https://github.com/noaman03/AA-e-commerce)** - Offline-first Flutter e-commerce app with a customer storefront, product variations, checkout, and a full admin panel in light and dark themes.
+4. **[PSA Fitness Academy](https://github.com/noaman03/psa-fitness-academy)** - Flutter Web and Firebase platform for academy roles, attendance, training, payments, QR workflows, and reports.
+5. **[Khayyer Food Donation](https://github.com/noaman03/khayyer-food-donation)** - Bilingual Flutter and Firebase platform connecting individual donors and organizations.
+6. **[Food Delivery App](https://github.com/noaman03/food-delivery-app)** - Flutter app with clean architecture, GetX, cart, checkout, maps, and distance-based delivery fees.
+7. **[Pharmacy Management System](https://github.com/noaman03/pharmacy-management-system)** - C# Windows Forms and SQL Server application for users, inventory, sales, and stock.
+8. **[Padel Management System](https://github.com/noaman03/padel-management-system)** - Flutter prototype for court discovery, reservations, tournaments, owner dashboards, and player communication.
+9. **[Todo List and Weather](https://github.com/noaman03/todo-list-and-weather)** - Offline Flutter task manager with SQLite, reminders, calendar views, and OpenWeatherMap integration.
+
+Most Flutter projects include a downloadable demo APK and a walkthrough video in their GitHub Releases.
 
 ## Selected Technologies
 
